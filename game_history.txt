@@ -30,3 +30,204 @@ Round 2 | You: Scissors | Computer: Paper | You Win | 22:42:23
 Round 3 | You: Scissors | Computer: Rock | Computer Wins | 22:42:27
 Round 4 | You: Scissors | Computer: Paper | You Win | 22:42:32
 ============================================================
+
+============================================================
+Player Name : Nihar
+Match Mode  : Best of 3
+Start Time  : 2026-07-03 20:11:56
+End Time    : 2026-07-03 20:12:05
+Duration    : 9.5 seconds
+Final Score : You 0 - 2 Computer
+Ties        : 0
+
+Round History:
+Round 1 | You: Scissors | Computer: Rock | Computer Wins | 20:11:59
+Round 2 | You: Scissors | Computer: Rock | Computer Wins | 20:12:03
+============================================================
+
+============================================================
+Player Name : Nihar
+Match Mode  : Best of 3
+Start Time  : 2026-07-03 20:11:56
+End Time    : 2026-07-03 20:12:10
+Duration    : 14.7 seconds
+Final Score : You 0 - 3 Computer
+Ties        : 0
+
+Round History:
+Round 1 | You: Scissors | Computer: Rock | Computer Wins | 20:11:59
+Round 2 | You: Scissors | Computer: Rock | Computer Wins | 20:12:03
+Round 3 | You: Scissors | Computer: Rock | Computer Wins | 20:12:09
+============================================================
+
+============================================================
+Player Name : Nihar
+Match Mode  : Best of 3
+Start Time  : 2026-07-03 20:11:56
+End Time    : 2026-07-03 20:12:17
+Duration    : 21.1 seconds
+Final Score : You 0 - 3 Computer
+Ties        : 1
+
+Round History:
+Round 1 | You: Scissors | Computer: Rock | Computer Wins | 20:11:59
+Round 2 | You: Scissors | Computer: Rock | Computer Wins | 20:12:03
+Round 3 | You: Scissors | Computer: Rock | Computer Wins | 20:12:09
+Round 4 | You: Scissors | Computer: Scissors | Tie | 20:12:14
+============================================================
+
+============================================================
+Player Name : Nihar
+Match Mode  : Best of 3
+Start Time  : 2026-07-03 20:11:56
+End Time    : 2026-07-03 20:12:24
+Duration    : 28.7 seconds
+Final Score : You 0 - 4 Computer
+Ties        : 1
+
+Round History:
+Round 1 | You: Scissors | Computer: Rock | Computer Wins | 20:11:59
+Round 2 | You: Scissors | Computer: Rock | Computer Wins | 20:12:03
+Round 3 | You: Scissors | Computer: Rock | Computer Wins | 20:12:09
+Round 4 | You: Scissors | Computer: Scissors | Tie | 20:12:14
+Round 5 | You: Paper | Computer: Scissors | Computer Wins | 20:12:23
+============================================================
+
+============================================================
+Player Name : Nihar
+Match Mode  : Best of 3
+Start Time  : 2026-07-03 20:11:56
+End Time    : 2026-07-03 20:12:30
+Duration    : 34.1 seconds
+Final Score : You 1 - 4 Computer
+Ties        : 1
+
+Round History:
+Round 1 | You: Scissors | Computer: Rock | Computer Wins | 20:11:59
+Round 2 | You: Scissors | Computer: Rock | Computer Wins | 20:12:03
+Round 3 | You: Scissors | Computer: Rock | Computer Wins | 20:12:09
+Round 4 | You: Scissors | Computer: Scissors | Tie | 20:12:14
+Round 5 | You: Paper | Computer: Scissors | Computer Wins | 20:12:23
+Round 6 | You: Scissors | Computer: Paper | You Win | 20:12:27
+============================================================
+
+============================================================
+Player Name : Nihar
+Match Mode  : Best of 3
+Start Time  : 2026-07-03 20:11:56
+End Time    : 2026-07-03 20:12:35
+Duration    : 39.2 seconds
+Final Score : You 1 - 5 Computer
+Ties        : 1
+
+Round History:
+Round 1 | You: Scissors | Computer: Rock | Computer Wins | 20:11:59
+Round 2 | You: Scissors | Computer: Rock | Computer Wins | 20:12:03
+Round 3 | You: Scissors | Computer: Rock | Computer Wins | 20:12:09
+Round 4 | You: Scissors | Computer: Scissors | Tie | 20:12:14
+Round 5 | You: Paper | Computer: Scissors | Computer Wins | 20:12:23
+Round 6 | You: Scissors | Computer: Paper | You Win | 20:12:27
+Round 7 | You: Scissors | Computer: Rock | Computer Wins | 20:12:33
+============================================================
+
+============================================================
+Player Name : Nihar
+Match Mode  : Best of 3
+Start Time  : 2026-07-03 20:11:56
+End Time    : 2026-07-03 20:12:41
+Duration    : 45.1 seconds
+Final Score : You 1 - 6 Computer
+Ties        : 1
+
+Round History:
+Round 1 | You: Scissors | Computer: Rock | Computer Wins | 20:11:59
+Round 2 | You: Scissors | Computer: Rock | Computer Wins | 20:12:03
+Round 3 | You: Scissors | Computer: Rock | Computer Wins | 20:12:09
+Round 4 | You: Scissors | Computer: Scissors | Tie | 20:12:14
+Round 5 | You: Paper | Computer: Scissors | Computer Wins | 20:12:23
+Round 6 | You: Scissors | Computer: Paper | You Win | 20:12:27
+Round 7 | You: Scissors | Computer: Rock | Computer Wins | 20:12:33
+Round 8 | You: Paper | Computer: Scissors | Computer Wins | 20:12:39
+============================================================
+
+============================================================
+Player Name : Nihar
+Match Mode  : Best of 3
+Start Time  : 2026-07-03 20:11:56
+End Time    : 2026-07-03 20:12:45
+Duration    : 49.9 seconds
+Final Score : You 1 - 6 Computer
+Ties        : 1
+
+Round History:
+Round 1 | You: Scissors | Computer: Rock | Computer Wins | 20:11:59
+Round 2 | You: Scissors | Computer: Rock | Computer Wins | 20:12:03
+Round 3 | You: Scissors | Computer: Rock | Computer Wins | 20:12:09
+Round 4 | You: Scissors | Computer: Scissors | Tie | 20:12:14
+Round 5 | You: Paper | Computer: Scissors | Computer Wins | 20:12:23
+Round 6 | You: Scissors | Computer: Paper | You Win | 20:12:27
+Round 7 | You: Scissors | Computer: Rock | Computer Wins | 20:12:33
+Round 8 | You: Paper | Computer: Scissors | Computer Wins | 20:12:39
+============================================================
+
+============================================================
+Player Name : Nihar
+Match Mode  : Best of 3
+Start Time  : 2026-07-03 20:12:59
+End Time    : 2026-07-03 20:13:07
+Duration    : 8.7 seconds
+Final Score : You 0 - 2 Computer
+Ties        : 0
+
+Round History:
+Round 1 | You: Paper | Computer: Scissors | Computer Wins | 20:13:03
+Round 2 | You: Rock | Computer: Paper | Computer Wins | 20:13:06
+============================================================
+
+============================================================
+Player Name : Nihar
+Match Mode  : Best of 3
+Start Time  : 2026-07-03 20:12:59
+End Time    : 2026-07-03 20:13:13
+Duration    : 14.5 seconds
+Final Score : You 0 - 3 Computer
+Ties        : 0
+
+Round History:
+Round 1 | You: Paper | Computer: Scissors | Computer Wins | 20:13:03
+Round 2 | You: Rock | Computer: Paper | Computer Wins | 20:13:06
+Round 3 | You: Scissors | Computer: Rock | Computer Wins | 20:13:11
+============================================================
+
+============================================================
+Player Name : Nihar
+Match Mode  : Best of 3
+Start Time  : 2026-07-03 20:12:59
+End Time    : 2026-07-03 20:13:18
+Duration    : 19.5 seconds
+Final Score : You 0 - 3 Computer
+Ties        : 1
+
+Round History:
+Round 1 | You: Paper | Computer: Scissors | Computer Wins | 20:13:03
+Round 2 | You: Rock | Computer: Paper | Computer Wins | 20:13:06
+Round 3 | You: Scissors | Computer: Rock | Computer Wins | 20:13:11
+Round 4 | You: Paper | Computer: Paper | Tie | 20:13:17
+============================================================
+
+============================================================
+Player Name : Nihar
+Match Mode  : Best of 3
+Start Time  : 2026-07-03 20:12:59
+End Time    : 2026-07-03 20:13:26
+Duration    : 27.1 seconds
+Final Score : You 1 - 3 Computer
+Ties        : 1
+
+Round History:
+Round 1 | You: Paper | Computer: Scissors | Computer Wins | 20:13:03
+Round 2 | You: Rock | Computer: Paper | Computer Wins | 20:13:06
+Round 3 | You: Scissors | Computer: Rock | Computer Wins | 20:13:11
+Round 4 | You: Paper | Computer: Paper | Tie | 20:13:17
+Round 5 | You: Scissors | Computer: Paper | You Win | 20:13:22
+============================================================

@@ -5,5 +5,12 @@
         "priority": "Medium",
         "due_date": "06-07-2026",
         "created_at": "01-07-2026 22:40:13"
+    },
+    {
+        "task": "Complete Today's Task.",
+        "status": "Pending",
+        "priority": "High",
+        "due_date": "02-05-2026",
+        "created_at": "03-07-2026 20:15:39"
     }
 ]
