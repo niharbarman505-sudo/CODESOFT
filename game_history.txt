@@ -1,0 +1,32 @@
+
+============================================================
+Player Name : Nihar
+Match Mode  : Best of 3
+Start Time  : 2026-07-01 22:42:12
+End Time    : 2026-07-01 22:42:34
+Duration    : 22.2 seconds
+Final Score : You 2 - 1 Computer
+Ties        : 1
+
+Round History:
+Round 1 | You: Paper | Computer: Paper | Tie | 22:42:19
+Round 2 | You: Scissors | Computer: Paper | You Win | 22:42:23
+Round 3 | You: Scissors | Computer: Rock | Computer Wins | 22:42:27
+Round 4 | You: Scissors | Computer: Paper | You Win | 22:42:32
+============================================================
+
+============================================================
+Player Name : Nihar
+Match Mode  : Best of 3
+Start Time  : 2026-07-01 22:42:12
+End Time    : 2026-07-01 22:43:02
+Duration    : 50.5 seconds
+Final Score : You 2 - 1 Computer
+Ties        : 1
+
+Round History:
+Round 1 | You: Paper | Computer: Paper | Tie | 22:42:19
+Round 2 | You: Scissors | Computer: Paper | You Win | 22:42:23
+Round 3 | You: Scissors | Computer: Rock | Computer Wins | 22:42:27
+Round 4 | You: Scissors | Computer: Paper | You Win | 22:42:32
+============================================================
